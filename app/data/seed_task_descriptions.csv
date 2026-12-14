@@ -1,0 +1,41 @@
+description,category,urgency
+tolong print tugas pdf 10 halaman di print corner dekat FT,print,normal
+butuh print makalah 5 halaman warna di percetakan sekitar kampus,print,normal
+print proposal skripsi 50 halaman jilid mika biru,print,low
+tolong print tugas excel laporan praktikum sebelum jam 1 siang,print,high
+print kartu rencana studi 2 rangkap untuk besok pagi,print,normal
+mau print slide presentasi 20 halaman warna buat sidang nanti sore,print,high
+tolong fotokopi dan print modul kuliah 30 halaman,print,low
+print laporan akhir praktikum jilid langsung dari file drive,print,normal
+butuh print tugas kelompok deadline jam 2 siang ini,print,high
+print cv dan surat lamaran 3 rangkap,print,low
+tolong titip beliin nasi goreng di kantin fakultas,titip_beli,normal
+titip beli es teh dan gorengan di kantin belakang,titip_beli,low
+tolong belikan kopi americano di cafe dekat gerbang kampus,titip_beli,normal
+titip beli obat flu di apotek kampus,titip_beli,high
+tolong beliin tiket parkir motor yang hilang di loket,titip_beli,normal
+titip beli nasi padang buat makan siang jam 12,titip_beli,high
+belikan air mineral galon untuk sekretariat ukm,titip_beli,low
+titip beli pulsa 25rb di konter dekat fakultas,titip_beli,normal
+tolong beliin alat tulis pulpen dan spidol di koperasi kampus,titip_beli,low
+titip beli masker dan hand sanitizer di apotek,titip_beli,normal
+tolong antarkan buku yang ketinggalan ke ruang dosen,antar_barang,high
+antar paket dari kosan ke gedung fakultas teknik,antar_barang,normal
+tolong antarkan flashdisk berisi file skripsi ke ruang baca,antar_barang,high
+antar dokumen akademik ke bagian tata usaha sebelum tutup,antar_barang,high
+tolong ambilkan paket di loker lalu antar ke sekretariat himpunan,antar_barang,normal
+antar laptop yang dipinjam teman ke perpustakaan,antar_barang,low
+tolong antar surat undangan ke ruang dosen pembimbing,antar_barang,normal
+antarkan kunci motor yang tertinggal di parkiran ke pos satpam,antar_barang,high
+tolong ambil paket di kantor pos kampus dan antar ke kos,antar_barang,normal
+antar bingkisan untuk teman yang sedang sakit di kos sebelah,antar_barang,low
+tolong gantikan antre ambil nomor di loket akademik,tugas_lain,normal
+butuh orang buat temenin ambil berkas di gedung rektorat,tugas_lain,low
+tolong jagain tempat duduk di aula sebelum acara dimulai,tugas_lain,normal
+butuh bantuan setting proyektor buat presentasi kelompok,tugas_lain,high
+tolong bantu foto dokumentasi acara seminar kampus,tugas_lain,low
+butuh orang buat scan dan upload dokumen ke portal akademik,tugas_lain,normal
+tolong wakilkan tanda tangan presensi karena sedang sakit,tugas_lain,high
+butuh bantuan antre daftar ulang di loket keuangan,tugas_lain,normal
+tolong bantu bawa barang pindahan kos teman satu kardus,tugas_lain,low
+butuh orang buat jagain laptop sebentar di perpustakaan,tugas_lain,normal

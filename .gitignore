@@ -1,0 +1,4 @@
+app/models/artifacts/*.pkl
+__pycache__/
+*.pyc
+.venv/
